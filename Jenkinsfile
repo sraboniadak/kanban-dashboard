@@ -8,9 +8,9 @@ pipeline {
     }
 
     environment {
-        IMAGE_REPO = 'hubpritamd/kanban-dashboard'
+        IMAGE_REPO = 'sraboniadak/kanban-dashboard'
         APP_CONTAINER = 'kanban-prod'
-        APP_PORT = '8082'
+        APP_PORT = '3000'
     }
 
     stages {
