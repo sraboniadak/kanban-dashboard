@@ -10,7 +10,7 @@ pipeline {
     environment {
         IMAGE_REPO = 'sraboniadak/kanban-dashboard'
         APP_CONTAINER = 'kanban-prod'
-        APP_PORT = '3000'
+        APP_PORT = '3030'
     }
 
     stages {
@@ -90,7 +90,7 @@ pipeline {
                     if ! docker run -d \
                         --name "$APP_CONTAINER" \
                         --restart unless-stopped \
-                        -p "${APP_PORT}:3000" \
+                        -p "${APP_PORT}:3030" \
                         --memory=256m \
                         --cpus=0.5 \
                         "$IMAGE"; then
