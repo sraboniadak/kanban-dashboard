@@ -90,7 +90,7 @@ pipeline {
                     if ! docker run -d \
                         --name "$APP_CONTAINER" \
                         --restart unless-stopped \
-                        -p "${APP_PORT}:8080" \
+                        -p "${APP_PORT}:3000" \
                         --memory=256m \
                         --cpus=0.5 \
                         "$IMAGE"; then
